@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>영화 리스트</title>
+    <link rel="stylesheet" href="style/movieList.css">
+    <link rel="stylesheet"
+     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+</head>
+
+<body>
+    <div class="container">
+        
+        <!-- header ----------------------------------------------------------- -->
+        <header>
+            <div class="menubar_width">
+                <!-- header01 --------->
+                <div class="header01">
+                    <!-- header01 왼쪽 (멤버쉽, 고객센터 ....) -->
+                    <ul class="header_left">
+                        <li>
+                            <a href="#" class="header_leftmenu">VIP LOUNGE</a>
+                            <a href="#" class="header_leftmenu">멤버쉽</a>
+                            <a href="#" class="header_leftmenu">고객센터</a>
+                        </li>
+                    </ul>
+                    <!-- header01 오른쪽 (로그아웃, 빠른예매) -->
+                    <ul class="header_right">
+                        <li>
+                            <a href="#" class="header_rightmenu">로그아웃</a>
+                            <a href="#" class="header_rightmenu">빠른예매</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- header02 --------->
+                <div class="header02">
+                    <!-- header02 왼쪽 (리스트?,검색) -->
+                    <div class="header02_left">
+                        <!-- list 아이콘 -->
+                        <a href="#" id="list_icon"><img src="img/ico-sitemap-white.png" class="icon_sitemap" alt="icon-sitemap"></a>
+                        <!-- 돋보기 아이콘 -->
+                        <a href="#" id="search"><img src="img/ico-search-white (1).png" class="icon-search" alt="icon-search"></a>
+                    </div>
+                    <!-- header02 미들 (메뉴바) -->
+                    <div class="middle_container">
+                        <div class="header02_middle">
+                            <ul class="menu">
+                                <li class="menubar">
+                                    <a href="#"><p id="menubar01">영화</p></a>
+                                    <ul class="menu_dropbox" id="menu_dropbox0">
+                                        <li>
+                                            <span >전체영화</span>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="menubar">
+                                    <a href="#"><p id="menubar02">예매</p></a>
+                                    <ul class="menu_dropbox"id="menu_dropbox1">
+                                        <li>
+                                            <span >빠른예매</span>
+                                            <span >상영시간표</span>
+                                            <span >더 부티크 프라이빗 예매</span>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="menubar">
+                                    <a href="#"><p id="menubar03">극장</p></a>
+                                    <ul class="menu_dropbox" id="menu_dropbox2">
+                                        <li>
+                                            <span >전체극장</span>
+                                            <span >특별관</span>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <img id="mainLogo" src="img/logo.png">
+                                </li>
+                                <li class="menubar">
+                                    <a href="#"><p id="menubar04">이벤트</p></a>
+                                    <ul class="menu_dropbox" id="menu_dropbox3">
+                                        <li>
+                                            <span >진행중 이벤트</span>
+                                            <span >지난 이벤트</span>
+                                            <span >당첨자 발표</span>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="menubar">
+                                    <a href="#"><p id="menubar05">스토어</p></a>
+                                    <ul class="menu_dropbox" id="menu_dropbox4">
+                                        <li>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="menubar">
+                                    <a href="#"><p id="menubar06">혜택</p></a>
+                                    <ul class="menu_dropbox" id="menu_dropbox5">
+                                        <li>
+                                            <span >메가박스 멤버쉽</span>
+                                            <span >제휴/할인</span>
+                                        </li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="background_drop"></div>
+                    </div>
+                    <!-- header02 오른쪽 (일정,마이페이지) -->
+                    <div class="header02_right">
+                        <!-- 일정 아이콘 -->
+                        <a href="#" id="schedule_icon"><img src="img/ico-schedule-white.png" class="icon_schedule" alt="스케쥴 아이콘"></a>
+                        <!-- 마이페이지 아이콘 -->
+                        <a href="#" id="mypage_icon"><img src="img/ico-mymega-white.png" class="icon_mypage" alt="마이페이지 아이콘"></a>
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <!-- (메뉴바 마우스오버하면 보이는 파트) -->
+            <div class="header02_searchClick">
+                <div class="searchTitle">
+                    <a href="#" class="bookRank">예매율순</a>
+                    <a href="#" class="viewRank">메가박스 관객순</a>
+                </div>
+                <div class="searchContent">
+                    <!-- 예매율순 화면 (Click) -->
+                     <div class="bookRankPart01">
+                        <div class="bookRankPart">
+                            <img src="img/movieposter02.jpg" id="search_movieposter" class="moviposter02" alt="movieposter02">
+                            <ul class="rank">
+                                <li>
+                                    <span class="rankNum">1</span>
+                                    <a href="#" class="moviename">극장판 주술회전:회옥.옥절</a>
+                                </li>
+                                <li>
+                                    <span class="rankNum">2</span>
+                                    <a href="#" class="moviename">극장판 체인소 맨:레저편</a>
+                                </li>
+                                <li>
+                                    <span class="rankNum">3</span>
+                                    <a href="#" class="moviename">어쩔수가없다</a>
+                                </li>
+                                <li>
+                                    <span class="rankNum">4</span>
+                                    <a href="#" class="moviename">투모로우바이투게터 브이알 콘서트 : 하트 어택</a>
+                                </li>
+                                <li>
+                                    <span class="rankNum">5</span>
+                                    <a href="#" class="moviename">보스</a>
+                                </li>
+                            </ul>
+                            <div class="searchPart">
+                                <input type="text" class="serching" placeholder="영화를 검색하세요">
+                                <img src="img/btn-header-search.png" class="searching_icon">
+                            </div>
+                        </div>
+                     </div>
+                     
+                    <!-- 관객순 화면 (Click) -->
+                     <div class="viewRankPart01">
+                        <div class="viewRankPart">
+                            <img src="img/movieposter03.jpg" id="search_movieposter01" class="moviposter02" alt="movieposter03">
+                            <ul class="rank">
+                                <li>
+                                    <span class="rankNum">1</span>
+                                    <a href="#" class="moviename">극장판 귀멸의 칼날: 무한성편</a>
+                                </li>
+                                <li>
+                                    <span class="rankNum">2</span>
+                                    <a href="#" class="moviename">F1 더 무비</a>
+                                </li>
+                                <li>
+                                    <span class="rankNum">3</span>
+                                    <a href="#" class="moviename">좀비딸</a>
+                                </li>
+                                <li>
+                                    <span class="rankNum">4</span>
+                                    <a href="#" class="moviename">진격의 거인 완결편 더 라스트 어택</a>
+                                </li>
+                                <li>
+                                    <span class="rankNum">5</span>
+                                    <a href="#" class="moviename">하얼빈</a>
+                                </li>
+                            </ul>
+                            <div class="searchPart">
+                                <input type="text" class="serching" placeholder="영화를 검색하세요">
+                                <img src="img/btn-header-search.png" class="searching_icon">
+                            </div>
+                        </div>
+                        
+                     </div>
+                </div>
+            </div>
+
+             <!-- header03 --------->
+            <div class="header03">
+                <!-- 클릭시 보이는 카테고리 -->
+                <div class="category">
+                    <h2>SITEMAP</h2>
+                    <ul class="sitemap">
+                        
+                        <li>
+                            <strong class="title">영화</strong>
+                            <p class="content">전체영화</p>
+                        </li>
+                        <li>
+                            <strong class="title">예매</strong>
+                            <p class="content">빠른예매</p>
+                            <p class="content">상영시간표</p>
+                            <p class="content">더 부티크 프라이빗 예매</p>
+                        </li>
+                        <li>
+                            <strong class="title">극장</strong>
+                            <p class="content">전체극장</p>
+                            <p class="content">특별관</p>
+                        </li>
+                        <li>
+                            <strong class="title">이벤트</strong>
+                            <p class="content">진행중 이벤트</p>
+                            <p class="content">지난 이벤트</p>
+                            <p class="content">당첨자 발표</p>
+                        </li>
+                        <li>
+                            <strong class="title">스토어</strong>
+                            <p class="content">새로운 상품</p>
+                            <p class="content">메가티켓</p>
+                            <p class="content">팝콘/음료/굿즈</p>
+                        </li>
+                        <li>
+                            <strong class="title">나의 메가박스</strong>
+                            <p class="content">나의 메가박스 홈</p>
+                            <p class="content">예매/구매내역</p>
+                            <p class="content">영화관람권</p>
+                            <p class="content">스토어교환권</p>
+                            <p class="content">할인/제휴쿠폰</p>
+                            <p class="content">멤버쉽포인트</p>
+                            <p class="content">나의 무비스토리</p>
+                            <p class="content">나의 이벤트 응모내역</p>
+                            <p class="content">나의 문의내역</p>
+                            <p class="content">자주쓰는 할인카드</p>
+                            <p class="content">회원정보</p>
+                        </li>
+                        <div class="secondpart">
+                            <li>
+                                <strong class="title">혜택</strong>
+                                <p class="content">멤버쉽 안내</p>
+                                <p class="content">VIP LOUNGE</p>
+                                <p class="content">제휴/할인</p>
+                            </li>
+                            <li>
+                                <strong class="title">고객센터</strong>
+                                <p class="content">고객센터 홈</p>
+                                <p class="content">자주묻는질문</p>
+                                <p class="content">공지사항</p>
+                                <p class="content">1:1문의</p>
+                                <p class="content">단체/대관문의</p>
+                                <p class="content">분실물문의</p>
+                            </li>
+                            <li>
+                                <strong class="title">회사소개</strong>
+                                <p class="content">메가박스소개</p>
+                                <p class="content">사회공헌</p>
+                                <p class="content">홍보자료</p>
+                                <p class="content">제휴/부대산업문의</p>
+                                <p class="content">온라인제보센터</p>
+                                <p class="content">IR자료</p>
+                                <p class="content">인재채용</p>
+                                <p class="content">윤리경영</p>
+                            </li>
+                            <li>
+                                <strong class="title">이용정책</strong>
+                                <p class="content">이용약관</p>
+                                <p class="content">위치기반서비스 이용약관</p>
+                                <p class="content">개인정보처리방침</p>
+                                <p class="content">스크린수배정에관한기준</p>
+                            </li>
+                        </div>
+                        
+                    </ul>
+                </div>
+                <div class="header03_all">
+                    <ul class="header03_left">
+                        <li>
+                            <!-- 홈 아이콘 -->
+                            <i class="fa-solid fa-house"></i>
+                            <a href="#">예매</a>
+                            <a href="#">빠른예매</a>
+                        </li>
+                    </ul>
+                </div>
+                
+            </div>   
+        </header>
+        <!-- section 01 -->
+        <section>
+            <div class="section01">
+                <h3>전체영화</h3>
+                <ul class="temaMenu">
+                    <li>
+<<<<<<< HEAD
+                        <a href="#" class="tema"><span class="temaName">박스오피스</span></a>
+=======
+                        <a href="#" class="tema" ><span class="temaName">박스오피스</span></a>
+>>>>>>> 50ca987 (20251019)
+                    </li>
+                    <li>
+                        <a href="#" class="tema"><span class="temaName">상영예정작</span></a>
+                    </li>
+                    <li>
+                        <a href="#" class="tema"><span class="temaName">MEGA ONLY</span></a>
+                    </li>
+                    <li>
+                        <a href="#" class="tema"><span class="temaName">필름소사이어티</span></a>
+                    </li>
+                    <li>
+                        <a href="#" class="tema"><span class="temaName">클래식소사이어티</span></a>
+                    </li>
+                </ul>
+                <div class="movie00"></div>
+            </div>
+        </section>
+<<<<<<< HEAD
+        
+=======
+
+        <!-- script ------------------------------------------------------------------------------ -->
+>>>>>>> 50ca987 (20251019)
+        <script>
+            // 메뉴바 (마우스 오버 -> 보임, 아웃 -> 숨김)
+        let menubar=document.querySelectorAll('.menubar'); // 배열
+        let menu_dropbox=document.querySelectorAll('.menu_dropbox'); // 배열
+        let menu_hidden=document.querySelectorAll('.menu_hidden');
+        let header02_menu=document.querySelector('.header02_menu');
+        let background_drop=document.querySelector('.background_drop');
+
+        for(let i=0;i<menubar.length;i++){
+            // 마우스오버
+            menubar[i].addEventListener('mouseover',()=>{
+                if(i === 4){
+                    background_drop.style.display='none';
+                }else{
+                    menu_dropbox[i].style.display='block';
+                    background_drop.style.display='block';
+                }
+                
+            })
+            // 마우스아웃
+            menubar[i].addEventListener('mouseleave',()=>{
+                menu_dropbox[i].style.display='none';
+                background_drop.style.display='none';
+            })
+            
+        }
+        // 리스트 클릭하면 카테고리 보이고 다시 숨기기 (toggle)
+        const list_icon=document.getElementById('list_icon');
+        const category=document.querySelector('.category');
+        const icon_sitemap=document.querySelector('.icon_sitemap');
+        const close_btn02=document.querySelector('.close_btn02');
+        const searchContent=document.querySelector('.searchContent');
+        const searchClick=document.querySelector('.header02_searchClick');
+        // 카테고리 클릭 함수
+        icon_sitemap.addEventListener('click',()=>{
+            const isActive=category.classList.toggle('active');
+            // category.classList.toggle('active');
+            if(isActive){
+                icon_sitemap.setAttribute("src","img/close_btn")
+                // 돋보기 창이 열려있는상태에서 카테고리를 클릭하면 돋보기창 숨기기
+                header02_searchClick.classList.remove('search_active');
+                icon_search.setAttribute("src","img/icon-search.png");
+            }else{
+                icon_sitemap.setAttribute("src","img/icon-sitemap.png")
+            }
+        })
+        
+        // 예매율순 클릭화면
+        const bookRank=document.querySelector('.bookRank');
+        const viewRank=document.querySelector('.viewRank');
+        const bookRankPart=document.querySelector('.bookRankPart01');
+        const viewRankPart=document.querySelector('.viewRankPart01');
+        const icon_search=document.querySelector('.icon-search');
+        const header02_searchClick=document.querySelector('.header02_searchClick');
+
+        bookRank.addEventListener('click',()=>{
+            bookRankPart.style.display='block';
+            viewRankPart.style.display='none';
+        })
+        viewRank.addEventListener('click',()=>{
+            viewRankPart.style.display='block';
+            bookRankPart.style.display='none';
+        })
+
+        // 돋보기 클릭하면 toggle로 화면 열고 숨기기
+        icon_search.addEventListener('click',()=>{
+            header02_searchClick.classList.toggle('search_active');
+            // 카테고리가 열린 상태에서 돋보기를 클릭하면 카테고리는 없어짐
+            category.classList.remove('active');
+            icon_sitemap.setAttribute("src","img/icon-sitemap.png");
+
+        })
+        // 돋보기 클릭 함수
+        icon_search.addEventListener('click',()=>{
+            const isActive02=category.classList.toggle('search_active');
+            if(isActive02){
+                icon_search.setAttribute("src","img/close_btn")
+                
+            }else{
+                icon_search.setAttribute("src","img/icon-search.png")
+            }
+        })
+        // 영화제목에 마우스오버하면 해당 영화 포스터로 사진 바뀜
+        const search_movieposter=document.getElementById('search_movieposter');
+        const moviename=document.querySelectorAll('.moviename');
+        // 예매율순
+            moviename[1].addEventListener('mouseover',()=>{
+            search_movieposter.setAttribute("src","img/movieposter04.jpg");
+            })
+            moviename[1].addEventListener('mouseout',()=>{
+            search_movieposter.setAttribute("src","img/movieposter02.jpg");
+            })
+            moviename[2].addEventListener('mouseover',()=>{
+            search_movieposter.setAttribute("src","img/movieposter05.jpg");
+            })
+            moviename[2].addEventListener('mouseout',()=>{
+            search_movieposter.setAttribute("src","img/movieposter02.jpg");
+            })
+            moviename[3].addEventListener('mouseover',()=>{
+            search_movieposter.setAttribute("src","img/movieposter06.jpg");
+            })
+            moviename[3].addEventListener('mouseout',()=>{
+            search_movieposter.setAttribute("src","img/movieposter02.jpg");
+            })
+            moviename[4].addEventListener('mouseover',()=>{
+            search_movieposter.setAttribute("src","img/movieposter07.jpg");
+            })
+            moviename[4].addEventListener('mouseout',()=>{
+            search_movieposter.setAttribute("src","img/movieposter02.jpg");
+            })
+        // 관객순
+            moviename[6].addEventListener('mouseover',()=>{
+            search_movieposter01.setAttribute("src","img/movieposter08.jpg");
+            })
+            moviename[6].addEventListener('mouseout',()=>{
+            search_movieposter01.setAttribute("src","img/movieposter03.jpg");
+            })
+            moviename[7].addEventListener('mouseover',()=>{
+            search_movieposter01.setAttribute("src","img/movieposter09.jpg");
+            })
+            moviename[7].addEventListener('mouseout',()=>{
+            search_movieposter01.setAttribute("src","img/movieposter03.jpg");
+            })
+            moviename[8].addEventListener('mouseover',()=>{
+            search_movieposter01.setAttribute("src","img/movieposter10.jpg");
+            })
+            moviename[8].addEventListener('mouseout',()=>{
+            search_movieposter01.setAttribute("src","img/movieposter03.jpg");
+            })
+            moviename[9].addEventListener('mouseover',()=>{
+            search_movieposter01.setAttribute("src","img/movieposter11.jpg");
+            })
+            moviename[9].addEventListener('mouseout',()=>{
+            search_movieposter01.setAttribute("src","img/movieposter03.jpg");
+            })
+
+
+            // 영화 리스트
+            let movie00=document.querySelector('.movie00');
+
+            let movieList=[
+                {id:0, name: '극장판 체인소 맨: 레제편', buy:'27.9',like:'10'},
+                {id:0, name: '극장판 주술회전: 회옥·옥', buy:'12',like:'20'},
+                {id:0, name: '퍼스트 라이드', buy:'9.5',like:'30'},
+                {id:0, name: '투모로우바이투게더 브이알 ', buy:'7.1',like:'40'},
+                {id:0, name: '극장판 체인소 맨: 레제편', buy:'27.9',like:'10'},
+                {id:0, name: '극장판 주술회전: 회옥·옥', buy:'12',like:'20'},
+                {id:0, name: '퍼스트 라이드', buy:'9.5',like:'30'},
+                {id:0, name: '투모로우바이투게더 브이알 ', buy:'7.1',like:'40'},
+            ]
+
+            function movie(){
+                let result='';
+                result+='<ul>';
+                    for(let i=0;i<movieList.length;i++){
+                        result+=`<li class="movieList_movie">
+                            <a href="#">
+                                <div class="part">
+<<<<<<< HEAD
+                                    <p class="rankNum">1</p>
+=======
+                                    <p class="rankNum">${i+1}</p>
+>>>>>>> 50ca987 (20251019)
+                                    <div class="boxoffice_movie">
+                                        <img class="moviePoster" src='img/movieList${i+1}.jpg' alt="${movieList[i].name}">
+                                        <!-- 마우스오버하면 생기는 설명란 -->
+                                        <div class="detail">
+                                            <div class="detail02">
+                                                <p class="story">
+                                                    최강의 두 사람, 다시는 돌아갈 수 없는 푸른 봄
+                                                    2006년 봄, 주술고등전문학교 시절의 고죠 사토루와 게토 스구루.</br>
+                                                    불사의 술식을 가진 주술계 핵심, 텐겐으로부터 의뢰가 도착한다.
+                                                </p>
+                                                <div class="score_part">
+                                                    <span class="score_title">관람평</span>
+                                                    <span class="score">9.5</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="ageTitle">
+                                <img class="age" src='img/age1.png' alt="${movieList[i].name}">
+                                <span class="movieTitle">${movieList[i].name}</span>
+                                </div>
+                                <span class="buy">예매율:${movieList[i].buy}</span>
+                            </a>
+                            <div class="list_btn">
+                                <button type="button" class="like_btn">
+                                    <span class="like_btn01">하트</span>
+                                </button>
+                                <button type="button" class="buy_btn">
+                                    <span class="buy_btn01">예매</span>
+                                </button>
+                            </div>
+                            </li>`
+                    }
+                result+='</ul>';
+                movie00.innerHTML=result;
+            }
+            movie();
+<<<<<<< HEAD
+=======
+
+            // 메뉴바 클릭하면 style변경
+            let tema=document.querySelectorAll('.tema');
+            let temaMenu_li=document.querySelectorAll('.temaMenu li');
+            let iscolor=true;
+
+            function movie_list(){
+                temaMenu_li[0].style.border='0.5px solid purple';
+                temaMenu_li[0].style.borderBottom='none';
+                temaMenu_li[0].style.borderLeft='0.5px solid purple';
+            }
+            movie_list();
+
+            for(let i=0;i<tema.length;i++){
+                tema[i].addEventListener('click',()=>{
+                    for(let i=0;i<tema.length;i++){
+                        temaMenu_li[i].style.border='0.5px solid rgb(228, 228, 228)';
+                        temaMenu_li[i].style.borderBottom='0.5px solid purple';
+                        temaMenu_li[i].style.borderLeft='none';
+                    }
+                        temaMenu_li[i].style.border='0.5px solid purple';
+                        temaMenu_li[i].style.borderBottom='none';
+                        temaMenu_li[i-1].style.borderRight='none';
+                        temaMenu_li[0].style.borderLeft='0.5px solid rgb(228, 228, 228)';
+                })
+            }
+>>>>>>> 50ca987 (20251019)
+        </script>
+</body>
+</html>

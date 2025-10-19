@@ -1,0 +1,545 @@
+@charset "utf-8";
+
+*{
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+body{
+    color: #333;
+}
+/* 공통 */
+ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+a{
+    text-decoration: none;
+    color: rgb(107, 107, 107);
+    padding: 0 5px;
+}
+
+/* 컨테이너 */
+.container{
+    /* border: 1px solid red; */
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+button{
+    cursor: pointer;
+}
+
+/* header 파트-------------------------------- */
+
+/* header 파트-------------------------------- */
+.container .menubar_width{
+    padding-top: 20px;
+    /* height: 91px; */
+    /* background-color: #242424; */
+}
+/* header01 */
+.container .header01{
+    /* border: 1px solid red; */
+    width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+ 
+}
+.container .header01 .header_left li a{
+    color: #6f6f6f;
+}
+.container .header01 .header_right li a{
+    color: #6f6f6f;
+}
+/* header02 */
+
+.container .header02 {
+    width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    /* 세로 중앙 정렬 */
+    align-items: center;
+}
+/* header02 아이콘 */
+.container .header02 .header02_left{
+    height: 55px;
+    /* padding-top: 17px; */
+    display: flex;
+    align-items: center;
+}
+.container .header02 .header02_left img{
+    margin-right: 15px;
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+    /* display: block; */
+}
+.container .header02 .header02_left .close_btn{
+    margin-right: 15px;
+    width: 22px;
+    height: 22px;
+    display: flex;
+    line-height: 22px;
+    color: #6f6f6f;
+    cursor: pointer;
+}
+.container .header02 .header02_left i{
+    margin-right: 15px;
+    font-size: 22px;
+    color: #6f6f6f;
+    cursor: pointer;
+}
+.container .header02 .header02_right{
+    height: 55px;
+    /* padding-top: 17px; */
+    display: flex;
+    align-items: center;
+}
+.container .header02 .header02_right i{
+    margin-left: 15px;
+    color: #6f6f6f;
+    cursor: pointer;
+}
+.container .header02 .middle_container{
+    width: 100%;
+}
+.container .header02 .middle_container .header02_middle .menu{
+    display: flex;
+    justify-content: center;
+}
+.container .header02 .middle_container .header02_middle .menu .menubar a{
+    color: #6f6f6f;
+}
+.container .header02 .middle_container .header02_middle .menu .menubar{
+    display: inline-block;
+    width: 100px;
+    text-align: center;
+}
+.container .header02 .middle_container .header02_middle #mainLogo{
+    cursor: pointer;
+    padding: 0 30px;
+}
+.container .header02 .middle_container .header02_middle .menu span{
+    padding-left: 25px;
+    color: white;
+}
+.container .header02 .middle_container .header02_middle .menu .menu_dropbox li span{
+    line-height: 40px;
+}
+.container .header02 .middle_container .header02_middle .menu span:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+.container .header02 .middle_container .header02_middle .menu #menu_dropbox0{
+    position: absolute;
+    z-index: 30;
+    display: none;
+}
+.container .header02 .middle_container .header02_middle .menu #menu_dropbox1{
+    position: absolute;
+    z-index: 31;
+    display: none;
+}
+.container .header02 .middle_container .header02_middle .menu #menu_dropbox2{
+    position: absolute;
+    z-index: 32;
+    display: none;
+}
+.container .header02 .middle_container .header02_middle .menu #menu_dropbox3{
+    position: absolute;
+    z-index: 33;
+    display: none;
+}
+.container .header02 .middle_container .header02_middle .menu #menu_dropbox5{
+    position: absolute;
+    z-index: 34;
+    display: none;
+}
+.container .header02 .middle_container .background_drop{
+    width: 100%;
+    height: 40px;
+    position: absolute;
+    z-index: 29;
+    left: 0;
+    background-color: #339eb2;
+    display: none;
+}
+/* 돋보기 클릭시 나오는 화면 */
+.container .header02_searchClick{
+    width: 100%;
+    height: 380px;
+    /* border: 1px solid red; */
+    background-color: rgb(44, 18, 97);
+    padding: 50px;
+    display: none;
+    position: absolute;
+    z-index: 50;
+}
+/* toggle active */
+.container .header02_searchClick.search_active{
+    display: block;
+}
+.container .header02_searchClick .bookRank,.viewRank,.moviename,.rankNum{
+    color: #fff;
+}
+.container .header02_searchClick .searchTitle{
+    display: flex;
+    width: 1100px;
+    text-align: center;
+    /* border: 1px solid rgb(0, 255, 17); */
+    margin: 0 auto;
+}
+/* 예매율순 클릭화면 */
+.container .header02_searchClick .searchContent .bookRankPart01{
+    display: block;
+}
+.container .header02_searchClick .searchContent .bookRankPart{
+    display: flex;
+    justify-content: space-between;
+    width: 1100px;
+    /* 세로 중앙 정렬 */
+    align-items: center;
+    /* border: 1px solid orange; */
+    margin: 0 auto;
+    margin-top: 30px;
+    
+}
+/* 관객순 클릭화면 */
+.container .header02_searchClick .searchContent .viewRankPart01{
+    display: none;
+}
+.container .header02_searchClick .searchContent .viewRankPart{
+    display: flex;
+    justify-content: space-between;
+    width: 1100px;
+    /* 세로 중앙 정렬 */
+    align-items: center;
+    /* border: 1px solid orange; */
+    /* gap: 50px; */
+    margin-top: 30px;
+    margin: 0 auto;
+    margin-top: 30px;
+    
+}
+.container .header02_searchClick .searchTitle{
+    font-size: 14px;
+    display: flex;
+    gap: 20px;
+}
+.container .header02_searchClick .searchTitle .bookRank:focus{
+    padding-bottom: 3px;
+    border-bottom: 1px solid #fff;
+}
+.container .header02_searchClick .searchTitle .viewRank:focus{
+    padding-bottom: 3px;
+    border-bottom: 1px solid #fff;
+}
+.container .header02_searchClick .searchContent .rank{
+    /* border: 1px solid pink; */
+    height: 214px;
+    width: 310px;
+}
+.container .header02_searchClick .searchContent .rank li{
+    line-height: 40px;
+    display: flex;
+}
+.container .header02_searchClick .searchContent .rank li .rankNum{
+    font-size: 25px;
+    font-weight: 300;
+    font-style: italic;
+    margin-right: 10px;
+}
+.container .header02_searchClick .searchContent .rank li .moviename{
+    font-size: 14px;
+    display: inline-block;
+}
+.container .header02_searchClick .searchContent .moviposter02{
+    width: 150px;
+    height: 214px;
+}
+.container .header02_searchClick .searchContent .searchPart{
+    /* border: 1px solid orange; */
+    width: 420px;
+    height: 60px;
+    border-bottom: 1px solid #fff;
+    margin-right: 120px;
+}
+.container .header02_searchClick .searchContent .searchPart input{
+    width: 360px;
+    height: 60px;
+    background-color: transparent;
+    border: none;
+    /* border: 1px solid orange; */
+}  
+.container .header02_searchClick .searchContent .searchPart input:focus{
+    outline: none;
+}
+.container .header02_searchClick .searchContent .searchPart input::placeholder{
+    color: #fff;
+    font-size: 18px;
+}
+.container .header02_searchClick .searchContent .searchPart .searching_icon{
+    text-align: center;
+    /* border: 1px solid orange; */
+    padding-left: 14px;
+}
+/* header03 */
+
+.container .header03{
+    width: 100%;
+    height: 42px;
+    background-color: rgb(247, 247, 247);
+    border-top: 1px solid darkgray;
+    margin-bottom: 40px;
+    position: relative;
+}
+/* 카테고리 */
+.container .header03 .category{
+    width: 100% ;
+    height: 750px;
+    background-color: #444;
+    color: rgb(212, 212, 212);
+    /* 클릭시 제일 위에 떠있어야함 ???????????????*/ 
+    position: absolute;
+    z-index: 50;
+    padding-top: 40px;
+    /* 클릭 전엔 숨기기 */
+    display: none;
+}
+.container .header03 .category h2{
+    width: 1100px;
+    margin: 0 auto;
+    padding-bottom: 20px;
+}
+/* toggle 사용해 */
+.container .header03 .category.active{
+    display: block;
+}
+
+.container .header03 .category .sitemap{
+    display: flex;
+    gap: 39px;
+    width: 1100px;
+    /* border: 1px solid orange; */
+    margin: 0 auto;
+    /* 자동 줄개행 */
+    flex-wrap: wrap;
+    padding-top: 10px;
+    position: relative;
+}
+
+.container .header03 .category .sitemap li{
+    text-align: center;
+    width: 150px;
+    /* border: 1px solid orange; */
+    font-size: 14px;
+    font-weight: 300;
+    padding-bottom: 40px;
+}
+.container .header03 .category .sitemap .secondpart{
+    display: flex;
+    gap: 39px;
+    position: absolute;
+    top: 280px;
+}
+.container .header03 .category .sitemap li .title{
+    border: 1px solid rgb(110, 110, 110);
+    border-left: none;
+    border-right: none;
+    width: 150px;
+    height: 45px;
+    line-height: 40px;
+    display: inline-block;
+    font-size: 17px;
+    color: white;
+}
+.container .header03 .category .sitemap .content:hover{
+    text-decoration: underline;
+    color: #1dabc8;
+    cursor: pointer;
+}
+.container .header03 .header03_all{
+    width: 1100px;
+    height: 42px;
+    /* border: 1px solid green; */
+    margin: 0 auto;
+    display: flex;
+    /* display 사용시에만 가능 */
+    align-items: center;
+    font-size: 14px;
+}
+.title{
+    margin-bottom: 10px;
+}
+.content{
+    margin-bottom: 10px;
+}
+
+<<<<<<< HEAD
+/* section -------------------------------------- */
+.section01{
+    width: 1100px;
+    margin:0 auto;
+    border: 1px solid blue;
+}
+.section01 .temaMenu{
+    display: flex;
+    
+}
+=======
+
+
+/* section ------------------------------------------------*/
+.section01{
+    width: 1100px;
+    margin:0 auto;
+    /* border: 1px solid blue; */
+}
+/* 상단 메뉴바 */
+.section01 .temaMenu{
+    display: flex;
+    width: 100%;
+    /* border: 1px solid green; */
+    justify-content: space-between;
+}
+.section01 .temaMenu li{
+    border: 0.5px solid rgb(228, 228, 228);
+    /* border-left: none; */
+    margin: 0;
+    height: 50px;
+    width: 224px;
+    border-bottom: 1px solid purple;
+    text-align: center;
+    line-height: 50px;
+}
+.section01 .temaMenu li .tema .temaName{ 
+    color: #222;
+}
+/* 무비 리스트 파트 */
+>>>>>>> 50ca987 (20251019)
+.section01 .movie00 ul{
+    display: flex;
+    gap: 10px;
+    width: 1100px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.section01 .movie00 ul .movieList_movie{
+    width: 230px;
+    height: 450px;
+<<<<<<< HEAD
+    border: 1px solid blue;
+}
+.section01 .movie00 ul .movieList_movie a .moviePoster{
+    width: 230px;
+    height: 330px;
+}
+=======
+    /* border: 1px solid blue; */
+}
+.section01 .movie00 ul .movieList_movie a .part{
+    width: 230px;
+    height: 330px;
+    border: 1px solid red;
+    position: relative;
+    border-radius: 10px;
+    /* overflow: hidden; 을 해야만 작동됨 */
+    overflow: hidden;
+}
+.section01 .movie00 ul .movieList_movie a .part .rankNum{
+    font-size: 30px;
+    font-style: italic;
+    font-weight: 350;
+    /* padding: 10px; */
+    position: absolute;
+    top: -20px;
+    left: 15px;
+    text-shadow: 2px 2px 3px rgba(0, 0, 0, 10); 
+    z-index: 10;
+}
+.section01 .movie00 ul .movieList_movie a .part .boxoffice_movie{
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.section01 .movie00 ul .movieList_movie a .part .boxoffice_movie .rank_movieposter{
+    width: 100%;
+    height: 100%;
+}
+
+
+/* 마우스 오버하면 보이는 설명란 --------------*/
+.section01 .movie00 ul .movieList_movie a .part .boxoffice_movie .detail{
+    width: 100%;
+    height: 100%;
+    /* border: 1px solid green; */
+    padding: 20px 15px;
+    background-color: #2d125f;
+    position: absolute;
+    top: 0px;
+    z-index: 20;
+    opacity: 0;
+}
+.section01 .movie00 ul .movieList_movie a .part .boxoffice_movie .detail:hover{
+    opacity: 1;
+    transition: 0.3s;
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.section01 .movie00 ul .movieList_movie a .part .boxoffice_movie .detail .detail02{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    
+    /* border: 1px solid orange; */
+}
+.section01 .movie00 ul .movieList_movie a .part .boxoffice_movie .detail .story{
+    /* overflow: hidden;  */
+    text-overflow: ellipsis;
+    /* white-space: nowrap; */
+    display: -webkit-box;
+    -webkit-line-clamp: 7;         /* 보여줄 줄 수 */
+    -webkit-box-orient: vertical;
+    color: white;
+    font-size: 14px;
+    line-height: 25px;
+    
+}
+.section01 .movie00 ul .movieList_movie a .part .boxoffice_movie .detail .score_part{
+    width: 100%;
+    position: absolute;
+    bottom: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+    border-top: 1px solid gray;
+    padding-top: 10px;
+}
+.section01 .movie00 ul .movieList_movie a .part .boxoffice_movie .detail .score_part .score_title{
+    color: white;
+    font-size: 14px;
+}
+.section01 .movie00 ul .movieList_movie a .part .boxoffice_movie .detail .score_part .score{
+    color: rgb(67, 189, 208);
+    font-size: 27px;
+}
+
+
+/* 포스터 밑 설명 */
+
+>>>>>>> 50ca987 (20251019)
+.section01 .movie00 ul .movieList_movie a .ageTitle{
+    display: flex;
+}
+.section01 .movie00 ul .movieList_movie a .age{
+    width: 23px;
+    height: 23px;
+}
